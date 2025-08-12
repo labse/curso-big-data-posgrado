@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+
+# Data / outputs
+data/
+outputs/
+*.parquet
+*.csv
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

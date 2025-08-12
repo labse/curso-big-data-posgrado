@@ -1,0 +1,12 @@
+name: Bug report
+description: Reportá un problema en el material
+title: "[Bug] resumen"
+labels: ["bug"]
+body:
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción
+      description: ¿Qué pasó?
+    validations:
+      required: true

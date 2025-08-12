@@ -1,0 +1,12 @@
+name: Propuesta de mejora
+description: Sugerí una mejora o nuevo contenido
+title: "[Feature] resumen"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+      description: ¿Qué te gustaría agregar o cambiar?
+    validations:
+      required: true
