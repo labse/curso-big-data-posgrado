@@ -1,0 +1,146 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Curso Intensivo de Big Data – Nivel Posgrado</title>
+  <meta name="description" content="Curso práctico de Big Data (16 semanas): Spark, Kafka, ETL, MLlib y despliegue con Docker. Modalidad teórico–práctica con proyecto final.">
+  <meta name="author" content="Aprender Big Data" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Curso Intensivo de Big Data – Nivel Posgrado" />
+  <meta property="og:description" content="De cero a pipelines Big Data: Spark, Kafka, ETL, MLlib y Docker." />
+  <meta property="og:type" content="website" />
+  <!-- Ajustado: imágenes en la RAÍZ del repo -->
+  <meta property="og:image" content="arquitectura_curso_light.png" />
+  <meta property="og:url" content="https://labse.github.io/curso-big-data-posgrado/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header container">
+    <a class="brand" href="#top" aria-label="Inicio del sitio">
+      <span class="brand__logo" aria-hidden="true">B</span>
+      <span class="brand__text">Big Data · Posgrado</span>
+    </a>
+    <nav class="nav">
+      <a href="#programa">Programa</a>
+      <a href="#modulos">Módulos</a>
+      <a href="#proyecto">Proyecto</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn--small" href="README_STUDENTS.md">Comenzar</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero__text">
+        <h1>Curso Intensivo de <span class="grad">Big Data</span></h1>
+        <p class="lead">
+          Diseñá, implementá y operá <strong>pipelines de datos</strong> de punta a punta:
+          Spark, Kafka, ETL, ML a escala y despliegue con Docker.
+        </p>
+        <div class="hero__cta">
+          <a class="btn" href="README_STUDENTS.md">Empezar ahora</a>
+          <a class="btn btn--ghost" href="SYLLABUS.md">Ver syllabus</a>
+        </div>
+        <ul class="badges">
+          <li>⏱ 16 semanas</li>
+          <li>🧪 Práctico desde el día 1</li>
+          <li>🎓 Proyecto final integrador</li>
+        </ul>
+      </div>
+      <div class="hero__art">
+        <figure class="card glass">
+          <!-- Ajustado: usar imagen en la raíz -->
+          <img src="arquitectura_curso_light.png" alt="Diagrama de arquitectura del curso">
+          <figcaption>Flujo de aprendizaje: ingestión → procesamiento → visualización</figcaption>
+        </figure>
+      </div>
+      <div class="hero__bg" aria-hidden="true"></div>
+    </section>
+
+    <section id="programa" class="features container">
+      <h2>Qué vas a lograr</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Arquitecturas Big Data</h3>
+          <p>Comprendé las 5V, almacenamiento distribuido (HDFS/S3) y patrones batch/streaming.</p>
+        </article>
+        <article class="card">
+          <h3>Pipelines ETL con Spark</h3>
+          <p>Transformá datos a escala con DataFrames/SQL y formatos columnar (Parquet/Arrow).</p>
+        </article>
+        <article class="card">
+          <h3>Streaming con Kafka</h3>
+          <p>Construí flujos en tiempo real con Kafka + Spark Structured Streaming.</p>
+        </article>
+        <article class="card">
+          <h3>ML a escala</h3>
+          <p>Entrená modelos con MLlib y evaluá su rendimiento de forma reproducible.</p>
+        </article>
+        <article class="card">
+          <h3>Despliegue moderno</h3>
+          <p>Empaquetá componentes con Docker y entendé lo esencial de orquestación.</p>
+        </article>
+        <article class="card">
+          <h3>Buenas prácticas</h3>
+          <p>Versionado, documentación, calidad de datos, linaje y trazabilidad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="modulos" class="modules container">
+      <h2>Módulos del curso</h2>
+      <ol class="timeline">
+        <li><strong>W1:</strong> Intro Big Data + EDA</li>
+        <li><strong>W2:</strong> SQL vs NoSQL (PostgreSQL / MongoDB)</li>
+        <li><strong>W3:</strong> Hadoop (HDFS/MapReduce)</li>
+        <li><strong>W4–5:</strong> Spark DataFrames/SQL + Logs</li>
+        <li><strong>W6:</strong> Kafka + Streaming</li>
+        <li><strong>W7–10:</strong> ETL + Parquet + Visualización</li>
+        <li><strong>W11–12:</strong> MLlib (regresión / clustering)</li>
+        <li><strong>W13:</strong> Docker</li>
+        <li><strong>W14–16:</strong> Proyecto final</li>
+      </ol>
+      <div class="modules__cta">
+        <a class="btn" href="README_STUDENTS.md">Guía del estudiante</a>
+        <a class="btn btn--ghost" href="https://github.com/labse/curso-big-data-posgrado" target="_blank" rel="noopener">Ver en GitHub</a>
+      </div>
+    </section>
+
+    <section id="proyecto" class="project container">
+      <h2>Proyecto final</h2>
+      <p>Aplicá todo lo aprendido en una solución end-to-end que incluya ingesta (batch o streaming), procesamiento, almacenamiento y visualización o modelo predictivo.</p>
+      <a class="btn" href="PROJECT_REPORT_TEMPLATE.md">Descargar plantilla del informe</a>
+    </section>
+
+    <section id="faq" class="faq container">
+      <h2>Preguntas frecuentes</h2>
+      <details class="card">
+        <summary>¿Necesito experiencia previa en Big Data?</summary>
+        <p>No. Se asume base en Python y manejo de Linux/WSL2. El curso es práctico y guiado.</p>
+      </details>
+      <details class="card">
+        <summary>¿Puedo cursar sin instalar nada?</summary>
+        <p>Sí. Muchos módulos tienen alternativa en Google Colab. Para Kafka/Spark locales, se sugieren contenedores.</p>
+      </details>
+      <details class="card">
+        <summary>¿Cómo se evalúa?</summary>
+        <p>Prácticos por módulo (40%), proyecto final (50%) y participación (10%).</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> Aprender Big Data · Curso de Big Data – Nivel Posgrado</p>
+    <p><a href="SYLLABUS.md">Syllabus</a> · <a href="README.md">README</a> · <a href="README_STUDENTS.md">Guía</a></p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
